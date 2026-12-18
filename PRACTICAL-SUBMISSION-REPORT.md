@@ -1,6 +1,7 @@
 # AI316B Set A DevOps Practical — Submission Report
 
 - **Student Name:** Aditya Mishra
+- **University Roll Number:** 202401100300017
 - **Forked Repository:** https://github.com/aditya-mishra-007/SSED-ESE-Set-A
 - **Target Upstream Repository:** https://github.com/atindeRR/SSED-ESE-Set-A
 - **Cluster:** Local Kubernetes (`kind` cluster `bookstore`, Kubernetes `v1.37.0`)
@@ -45,4 +46,4 @@
 ## Pending User Actions Before Final Moodle Submission
 
 1. Capture the 5 terminal screenshots (`01-frontend-docker-build.png`, `02-backend-docker-build.png`, `04-bookstore-pods.png`, `05-bookstore-services.png`, `06-postgres-pvc-bound.png`) with Windows Snipping Tool using the commands listed in the final summary.
-2. Confirm your University Roll Number and authenticate `gh auth login` (or open GitHub PR in browser) to submit the Pull Request to `atindeRR/SSED-ESE-Set-A`.
+2. Authenticate `gh auth login` (or open GitHub PR in browser) to submit the Pull Request to `atindeRR/SSED-ESE-Set-A` using Roll Number `202401100300017`.
